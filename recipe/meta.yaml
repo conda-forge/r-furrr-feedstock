@@ -3,7 +3,7 @@
 
 package:
   name: r-furrr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 82f8d18078fdde968bdf8ea978a91b936a8bc5d0b3f41ce0f6e2c6bc0efce714
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
